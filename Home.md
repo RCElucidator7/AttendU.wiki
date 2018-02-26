@@ -19,8 +19,6 @@ Progress update 15/2/18:
 We have a basic idea on the layout of the app as seen below. The user will input their login information for the current class and the student will be brought to the home page, where they can view information on their grades/attendance.
 
 ![](https://github.com/RCElucidator7/AttendU/tree/master/Images/login.PNG)
- 	 	 
-
 ![](https://github.com/RCElucidator7/AttendU/tree/master/Images/home.PNG)
 ![](https://github.com/RCElucidator7/AttendU/tree/master/Images/classinfo.PNG)
 ![]://github.com/RCElucidator7/AttendU/tree/master/Images/timetable.PNG)
